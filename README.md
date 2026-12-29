@@ -1,14 +1,11 @@
-# stock-volatility-comparison-tool
-Python tool that compares an Indian stock's volatility with the Nifty 50 and Sensex
-
-# Stock Volatility Comparison
-Enter an NSE stock symbol to see how sharply its price has moved
-over the past year, compared with the Nifty 50 and Sensex.
+# stock volatility comparison tool
+Python tool that compares an Indian stock's volatility with the Nifty 50 and Sensex.
+Enter an NSE stock symbol to see how sharply its price has moved over the past year, compared with the Nifty 50 and Sensex
 
 ## What it does
 - Downloads one year of daily prices from Yahoo Finance
 - Calculates daily returns and annualised volatility
-- Charts 21-day rolling volatility for the stock and both indices
+- Charts 21 day rolling volatility for the stock and both indices
 
 ## Built with
 Python, yfinance, matplotlib
